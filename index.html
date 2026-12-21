@@ -3,82 +3,85 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Double-E Studio — Mobile App Portfolio</title>
-  <meta name="description" content="Double-E Studio crafts polished mobile experiences for iOS & Android. Explore our portfolio of apps." />
+  <title>Double-E Studio — Free iOS &amp; Android apps</title>
+  <meta name="description" content="We make free apps for iOS and Android. Two so far: The Grove, a sleep sound app, and Flora, a new flower on your Home Screen every day." />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Double-E Studio" />
+  <meta property="og:url" content="https://double-e-studio.github.io/portfolio/" />
+  <meta property="og:title" content="Double-E Studio — Free iOS &amp; Android apps" />
+  <meta property="og:description" content="We make free apps for iOS and Android. Two so far: The Grove, a sleep sound app, and Flora, a new flower on your Home Screen every day." />
+  <meta property="og:image" content="https://double-e-studio.github.io/portfolio/images/og.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Double-E Studio — we make free apps for iOS and Android." />
+  <meta name="twitter:card" content="summary_large_image" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Newsreader:opsz,wght@6..72,300;6..72,400&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
 
-  <!-- Floating particles -->
-  <div class="particles" id="particles" aria-hidden="true"></div>
-
   <!-- ─── NAVBAR ────────────────────────────── -->
   <nav class="navbar" id="navbar">
-    <a href="index.html" class="nav-logo">
-      Double-E Studio
-    </a>
+    <a href="index.html" class="nav-logo">Double-E Studio</a>
 
     <ul class="nav-links" id="navLinks">
       <li><a href="index.html" class="active">Home</a></li>
       <li><a href="#apps">Projects</a></li>
       <li><a href="contact.html">Contact</a></li>
-      <li><a href="contact.html" class="nav-cta">Get in Touch</a></li>
+      <li><a href="contact.html" class="nav-cta">Get in touch</a></li>
     </ul>
 
-    <div class="hamburger" id="hamburger" aria-label="Toggle menu">
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
       <span></span><span></span><span></span>
-    </div>
+    </button>
   </nav>
 
-  <!-- ─── HERO / ABOUT ──────────────────────── -->
+  <!-- ─── HERO ──────────────────────────────── -->
   <section class="hero" id="hero">
-    <div class="hero-grid">
+    <div class="hero-inner">
 
-      <!-- Brand / Logo side -->
-      <div class="hero-brand fade-in">
-        <div class="studio-logo">
-          <div class="studio-badge">Independent Studio</div>
-          <h1 class="studio-name">
-            Double-E
-            <span>Studio</span>
-          </h1>
-        </div>
+      <div class="hero-brand">
+        <h1 class="studio-name">
+          Double-E
+          <span>Studio</span>
+        </h1>
+
+        <p class="studio-intro">
+          We make free apps for iOS and Android. Two so far.
+        </p>
 
         <div class="hero-stats">
           <div class="stat-item">
-            <div class="stat-value" data-target="2">0</div>
-            <div class="stat-label">Apps Released</div>
+            <span class="stat-value">2</span>
+            <span class="stat-label">Apps shipped</span>
           </div>
           <div class="stat-item">
-            <div class="stat-value" data-target="2">0</div>
-            <div class="stat-label">Platforms</div>
-          </div>
-          <div class="stat-item">
-            <div class="stat-value" data-target="100" data-suffix="%">0%</div>
-            <div class="stat-label">Free to use</div>
+            <span class="stat-value">11.5k+</span>
+            <span class="stat-label">Downloads</span>
           </div>
         </div>
       </div>
 
-      <!-- About card -->
-      <div class="hero-about fade-in" style="transition-delay: 0.15s">
-        <div class="about-label">Who We Are</div>
-        <h2 class="about-title">Three developers.<br />One shared passion.</h2>
-        <p class="about-text">
-          Double-E Studio is an independent mobile software studio founded by Michele Cipriani and Edoardo Bazzotti.
-          We design and build applications for both iOS and Android.
-          Our philosophy is simple: <em>every app should feel native, be completely free, and genuinely improve daily life, even in small ways.</em>
+      <div class="hero-note">
+        <p>
+          Roughly 150k apps get released every month in 2026. So why keep building stuff?
+        </p>
+        <p>
+          First, we had fun building these apps. And second, free stuff is always hard to find
+          out there.
+        </p>
+        <p>
+          And yes, we're down &euro;125 just to be able to publish (&euro;100 a year to Apple, plus a
+          one-off &euro;25 for Google Play).
         </p>
         <div class="interests-grid">
-          <div class="interest-tag">Mobile-First Design</div>
-          <div class="interest-tag">AI Integration</div>
-          <div class="interest-tag">UI / UX Craft</div>
-          <div class="interest-tag">Swift</div>
-          <div class="interest-tag">Wellness Apps</div>
-          <div class="interest-tag">Privacy Focused</div>
+          <span class="interest-tag">Swift &amp; SwiftUI</span>
+          <span class="interest-tag">Kotlin Multiplatform</span>
+          <span class="interest-tag">Privacy focused</span>
         </div>
       </div>
 
@@ -88,95 +91,81 @@
   <!-- ─── APPS SECTION ──────────────────────── -->
   <section class="apps-section" id="apps">
 
-    <div class="section-header fade-in">
-      <div class="section-label">Our Projects</div>
-      <h2 class="section-title">Apps We've Built</h2>
-      <p class="section-sub">Each application is crafted with attention to detail, available completely free on the App Store and / or Google Play.</p>
+    <div class="section-header">
+      <h2 class="section-title">Apps we've built</h2>
+      <p class="section-sub">
+        Both are free on the App Store and Google Play. No ads, no in-app purchases, no accounts.
+      </p>
     </div>
 
     <!-- ── APP 1: The Grove ─────────────────── -->
-    <article class="app-card app-card--grove fade-in" id="app-grove">
+    <article class="app-card app-card--grove" id="app-grove">
 
       <div class="app-visual">
-        <img
-          src="images/TheGrove.png"
-          alt="The Grove app screenshot"
-          class="app-mockup"
-          loading="lazy"
-        />
+        <img src="images/TheGrove.webp" alt="The Grove app screenshot" class="app-mockup" width="650" height="1290" loading="lazy" />
       </div>
 
       <div class="app-info">
-        <div class="app-badges">
-          <div class="app-platform-badge badge--cross">🌐 iOS &amp; Android</div>
-          <div class="stat-badge stat-badge--date">📅 Dec 2025</div>
-          <div class="stat-badge stat-badge--dl">⬇️ 8.5k+ downloads</div>
-          <div class="stat-badge stat-badge--stars">★ 5.0</div>
-        </div>
-
-        <h3 class="app-title">The Grove</h3>
-        <p class="app-tagline">Your personal sleep sound sanctuary.</p>
-
-        <p class="app-description">
-          Immerse yourself in a carefully curated collection of nature sounds and ambient atmospheres.
-          The Grove lets you create your perfect relaxation soundscape: rain, thunderstorms, ocean waves,
-          crackling campfires and much more. Blend multiple tracks, set a sleep timer and even pair stunning
-          visuals with audio through <em>Immersion Mode</em>.
+        <p class="app-meta">
+          <span>iOS &amp; Android</span>
+          <span class="sep">·</span>
+          <span>Released Oct 2025</span>
+          <span class="sep">·</span>
+          <span>10k+ downloads</span>
+          <span class="sep">·</span>
+          <span>5.0 on the App Store</span>
         </p>
 
-        <div class="app-features">
-          <div class="feature-item">
-            <div class="feature-icon">🌧️</div>
-            <span>Nature sounds — rain, thunder, ocean waves, forest &amp; more</span>
-          </div>
-          <div class="feature-item">
-            <div class="feature-icon">🔥</div>
-            <span>Ambient atmospheres — campfire, indoor spaces, cosy environments</span>
-          </div>
-          <div class="feature-item">
-            <div class="feature-icon">🎨</div>
-            <span>Custom mix builder — blend tracks into your personal soundscape</span>
-          </div>
-          <div class="feature-item">
-            <div class="feature-icon">🎥</div>
-            <span>Immersion Mode — full video + audio relaxation experience</span>
-          </div>
-          <div class="feature-item">
-            <div class="feature-icon">⏰</div>
-            <span>Sleep timer — automatically stops after you fall asleep</span>
-          </div>
-        </div>
+        <h3 class="app-title">The Grove</h3>
+        <p class="app-tagline">Your sleep sound app.</p>
 
-        <div class="app-footer-info">
-          <div class="info-chip"><span class="dot"></span> Free — No IAP</div>
-          <div class="info-chip">🔒 No data collected</div>
-        </div>
+        <p class="app-description">
+          Choose your favourite nature sound to help you sleep faster and better, or just to cool off
+          from a stressful day. You can pick one sound or more, set a timer before going to sleep, or
+          set a Pomodoro timer if you want to use it while studying.
+        </p>
 
-        <div style="display: flex; gap: 12px; flex-wrap: wrap;">
-          <a href="https://apps.apple.com/app/id6754394085" target="_blank" rel="noopener" class="app-cta cta--grove">
-            🍎 App Store
+        <ul class="app-features">
+          <li>
+            <b><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 14.9A7 7 0 1 1 15.7 8h1.8a4.5 4.5 0 0 1 2.5 8.2"/><path d="M16 14v6"/><path d="M8 14v6"/><path d="M12 16v6"/></svg> Nature sounds</b>
+            <span>Rain, sea, forest and many more (over 80 sounds)</span>
+          </li>
+          <li>
+            <b><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 4H14"/><path d="M10 4H3"/><path d="M21 12H12"/><path d="M8 12H3"/><path d="M21 20H16"/><path d="M12 20H3"/><path d="M14 2v4"/><path d="M8 10v4"/><path d="M16 18v4"/></svg> Custom mix builder</b>
+            <span>Layer tracks into a soundscape and save it for later</span>
+          </li>
+          <li>
+            <b><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 13 5.223 3.482a.5.5 0 0 0 .777-.416V7.87a.5.5 0 0 0-.752-.432L16 10.5"/><rect x="2" y="6" width="14" height="12" rx="2"/></svg> Immersion Mode</b>
+            <span>Full-screen video paired with the audio you're playing</span>
+          </li>
+          <li>
+            <b><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 2h4"/><path d="M12 14v-4"/><circle cx="12" cy="14" r="8"/></svg> Sleep timer</b>
+            <span>Fades out and stops on its own after you fall asleep</span>
+          </li>
+        </ul>
+
+        <div class="app-actions">
+          <a href="https://apps.apple.com/app/id6754394085" target="_blank" rel="noopener" class="app-cta">
+            <svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M17.05 20.28c-.98.95-2.05.8-3.08.35-1.09-.46-2.09-.48-3.24 0-1.44.62-2.2.44-3.06-.35C2.79 15.25 3.51 7.59 9.05 7.31c1.35.07 2.29.74 3.08.8 1.18-.24 2.31-.93 3.57-.84 1.51.12 2.65.72 3.4 1.8-3.12 1.87-2.38 5.98.48 7.13-.57 1.5-1.31 2.99-2.54 4.09zM12.03 7.25c-.15-2.23 1.66-4.07 3.74-4.25.29 2.58-2.34 4.5-3.74 4.25z"/></svg>
+            App Store
           </a>
-          <a href="https://play.google.com/store/apps/details?id=com.thegrove.sleepsound" target="_blank" rel="noopener" class="app-cta cta--grove" style="background: linear-gradient(135deg,#5b21b6,#4c1d95);">
-            ▶ Google Play
+          <a href="https://play.google.com/store/apps/details?id=com.thegrove.sleepsound" target="_blank" rel="noopener" class="app-cta app-cta--ghost">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594zM1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924zm12.207 10.065l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973zm0 2.067l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"/></svg>
+            Google Play
           </a>
         </div>
 
-        <!-- WHY WE BUILT IT -->
         <div class="why-built">
           <button class="why-toggle" aria-expanded="false" onclick="toggleWhy(this)">
-            <span class="why-toggle-label">💡 Why we built this</span>
-            <span class="why-toggle-icon">▾</span>
+            Why we built this
+            <span class="why-toggle-icon" aria-hidden="true">▾</span>
           </button>
           <div class="why-body">
-            <div class="why-inner">
-              <span class="why-quote-mark">&ldquo;</span>
-              <p class="why-text">
-                Most apps offering nature sounds lock the majority of their library behind steep paywalls,
-                leaving users with only 3–4 free sounds and ads on top of that.
-                We thought that was unfair. So we built The Grove: <strong>100% free, zero ads, over 80 sounds</strong>
-                and every feature unlocked from day one.
-              </p>
-            </div>
+            <p class="why-text">
+              Most apps offering nature sounds lock the majority of their library behind steep paywalls,
+              leaving users with only 3–4 free sounds and ads on top of that. So we built
+              <strong>a free one</strong>.
+            </p>
           </div>
         </div>
       </div>
@@ -184,80 +173,62 @@
     </article>
 
     <!-- ── APP 2: Flora ─────────────────────── -->
-    <article class="app-card app-card--flora reverse fade-in" id="app-flora">
+    <article class="app-card app-card--flora reverse" id="app-flora">
 
       <div class="app-visual">
-        <img
-          src="images/Flora.png"
-          alt="Flora app screenshot"
-          class="app-mockup"
-          loading="lazy"
-          style="filter: drop-shadow(0 30px 60px rgba(0,0,0,0.5));"
-        />
+        <img src="images/Flora.webp" alt="Flora app screenshot" class="app-mockup" width="650" height="1290" loading="lazy" />
       </div>
 
       <div class="app-info">
-        <div class="app-badges">
-          <div class="app-platform-badge badge--ios">🍎 iOS Exclusive</div>
-          <div class="stat-badge stat-badge--date">📅 Mar 2026</div>
-          <div class="stat-badge stat-badge--dl">⬇️ 1.5k+ downloads</div>
-        </div>
+        <p class="app-meta">
+          <span>iOS only</span>
+          <span class="sep">·</span>
+          <span>Released Mar 2026</span>
+          <span class="sep">·</span>
+          <span>1.5k+ downloads</span>
+        </p>
 
         <h3 class="app-title">Flora</h3>
         <p class="app-tagline">A new flower blooms every day, right on your Home Screen.</p>
 
         <p class="app-description">
-          Flora is a beautiful iOS application that celebrates the diversity of the plant kingdom.
-          Each day a brand-new flower is revealed directly on your Home Screen through native iOS Widgets.
-          Discover stunning botanical photography, learn about each species, and let your lock screen
-          turn into a living garden that changes with the seasons.
+          Each morning Flora reveals a new species through a native iOS widget, with botanical
+          photography, a short description, where it grows and how hard it is to keep alive. Your Lock
+          Screen turns into a garden that changes with the seasons.
         </p>
 
-        <div class="app-features">
-          <div class="feature-item">
-            <div class="feature-icon">🌸</div>
-            <span>Daily flower — a new bloom showcased every single day</span>
-          </div>
-          <div class="feature-item">
-            <div class="feature-icon">🪟</div>
-            <span>Native iOS Widgets — Home Screen &amp; Lock Screen support</span>
-          </div>
-          <div class="feature-item">
-            <div class="feature-icon">📚</div>
-            <span>Botanical details — species info, origin &amp; curiosities</span>
-          </div>
-          <div class="feature-item">
-            <div class="feature-icon">✨</div>
-            <span>Minimal design — elegant UI built entirely in Swift &amp; SwiftUI</span>
-          </div>
+        <ul class="app-features">
+          <li>
+            <b><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 16.5A4.5 4.5 0 1 1 7.5 12 4.5 4.5 0 1 1 12 7.5a4.5 4.5 0 1 1 4.5 4.5 4.5 4.5 0 1 1-4.5 4.5"/><path d="M12 7.5V9"/><path d="M7.5 12H9"/><path d="M16.5 12H15"/><path d="M12 16.5V15"/></svg> Daily flower</b>
+            <span>A new bloom showcased every single day</span>
+          </li>
+          <li>
+            <b><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/></svg> Native widgets</b>
+            <span>Home Screen and Lock Screen, in every size</span>
+          </li>
+          <li>
+            <b><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></svg> Botanical details</b>
+            <span>Species info, origin and growing difficulty</span>
+          </li>
+        </ul>
+
+        <div class="app-actions">
+          <a href="https://apps.apple.com/us/app/flora-flower-of-the-day/id6759986494" target="_blank" rel="noopener" class="app-cta">
+            <svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M17.05 20.28c-.98.95-2.05.8-3.08.35-1.09-.46-2.09-.48-3.24 0-1.44.62-2.2.44-3.06-.35C2.79 15.25 3.51 7.59 9.05 7.31c1.35.07 2.29.74 3.08.8 1.18-.24 2.31-.93 3.57-.84 1.51.12 2.65.72 3.4 1.8-3.12 1.87-2.38 5.98.48 7.13-.57 1.5-1.31 2.99-2.54 4.09zM12.03 7.25c-.15-2.23 1.66-4.07 3.74-4.25.29 2.58-2.34 4.5-3.74 4.25z"/></svg>
+            App Store
+          </a>
         </div>
 
-        <div class="app-footer-info">
-          <div class="info-chip"><span class="dot"></span> Free — No IAP</div>
-          <div class="info-chip">🛠 Swift / SwiftUI</div>
-          <div class="info-chip">🍎 iOS only</div>
-        </div>
-
-        <a href="https://apps.apple.com/us/app/flora-flower-of-the-day/id6759986494" target="_blank" rel="noopener" class="app-cta cta--flora">
-          🍎 App Store
-        </a>
-
-        <!-- WHY WE BUILT IT -->
         <div class="why-built">
           <button class="why-toggle" aria-expanded="false" onclick="toggleWhy(this)">
-            <span class="why-toggle-label">💡 Why we built this</span>
-            <span class="why-toggle-icon">▾</span>
+            Why we built this
+            <span class="why-toggle-icon" aria-hidden="true">▾</span>
           </button>
           <div class="why-body">
-            <div class="why-inner">
-              <span class="why-quote-mark">&ldquo;</span>
-              <p class="why-text">
-                Can you name more than 10 flowers? We couldn't either.
-                That question sparked Flora: a tiny daily ritual that lets you discover a new bloom every morning
-                right on your Lock Screen or Home Screen widget. Each flower comes with a short description,
-                an interesting fact and tips on how difficult it is to grow.
-              </p>
-            </div>
+            <p class="why-text">
+              Can you name more than 10 flowers? We couldn't either. So we thought maybe it would be
+              cool to have a tiny new flower as a widget every day, to learn something new.
+            </p>
           </div>
         </div>
       </div>
@@ -268,20 +239,16 @@
 
   <!-- ─── FOOTER ────────────────────────────── -->
   <footer>
-    <div class="footer-logo">
-      <div class="logo-mark">EE</div>
-      Double-E Studio
-    </div>
-    <p class="footer-copyright">© 2025 Double-E Studio. All rights reserved.</p>
+    <span class="footer-logo">Double-E</span>
+    <p class="footer-copyright">© <span class="year">2026</span> Double-E Studio</p>
   </footer>
 
   <script src="script.js"></script>
   <script>
     function toggleWhy(btn) {
       const expanded = btn.getAttribute('aria-expanded') === 'true';
-      btn.setAttribute('aria-expanded', !expanded);
-      const body = btn.nextElementSibling;
-      body.classList.toggle('open', !expanded);
+      btn.setAttribute('aria-expanded', String(!expanded));
+      btn.nextElementSibling.classList.toggle('open', !expanded);
     }
   </script>
 </body>
